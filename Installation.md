@@ -1,8 +1,24 @@
-
-
 # Dependencies
 
-## Available in Ubuntu/pip repos
+## List
+
+In order to run all the ROS nodes in this repository you need:
+
+* ROS Indigo
+* OpenRAVE 0.8.2 (with Python bindings)
+* scikit-learn (0.14.1) (Python)
+* numpy (1.8.2) (Python)
+* numpy-stl (2.2.0) (Python)
+* PyYaml (Python)
+* tf (Python)
+* scipy (Python)
+* python-igraph (0.6.5) (Python)
+* matplotlib (Python)
+* libspatialindex-dev (C library)
+* Rtree (Python)
+
+
+## Binary install from Ubuntu/pip repos
 
 ### Basic dependencies
 ```
